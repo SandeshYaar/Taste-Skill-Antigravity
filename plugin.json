@@ -1,0 +1,21 @@
+{
+  "name": "taste-skill-antigravity",
+  "displayName": "Taste Skill 2.6 for Antigravity",
+  "version": "2.6.0",
+  "description": "Design and review original websites, landing pages, portfolios, and web dashboards with taste-skill (design-taste-frontend + taste-copywriting) from leonxlnx/taste-skill v2.6.0 (MIT), packaged natively for Google Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use design-taste-frontend to build an original landing page for this brief",
+    "Review and sharpen this UI copy with taste-copywriting",
+    "Check my website design and layout quality in a local browser"
+  ],
+  "author": {
+    "name": "leonxlnx — Antigravity plugin packaging",
+    "url": "https://github.com/Leonxlnx/taste-skill"
+  },
+  "homepage": "https://tasteskill.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Leonxlnx/taste-skill"
+  }
+}
